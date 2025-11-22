@@ -1,0 +1,486 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\controllers\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\controllers\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\controllers\\pointsofinterestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\controllers\\pointsofinterestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\citiesdatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\citiesdatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\appsettings.pro.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\appsettings.pro.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\migrations\\20251107094230_miniposmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\migrations\\20251107094230_miniposmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\dbcontexts\\cityinfocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\dbcontexts\\cityinfocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\models\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\models\\citydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\models\\citywithoutpointofinterestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\models\\citywithoutpointofinterestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\models\\pointofinterestforupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\models\\pointofinterestforupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\models\\pointofinterestforcreationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\models\\pointofinterestforcreationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\models\\pointofinterestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\models\\pointofinterestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\cityinfo.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\cityinfo.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\profiles\\cityprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\profiles\\cityprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\entities\\pointofinterest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\entities\\pointofinterest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\entities\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\entities\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\services\\cityinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\services\\cityinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\services\\icityinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\services\\icityinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\services\\cloudmailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\services\\cloudmailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\migrations\\20251029093032_cityinfodbinitialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\migrations\\20251029093032_cityinfodbinitialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\migrations\\cityinfocontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\migrations\\cityinfocontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\services\\imailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\services\\imailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251029101418_Test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CityInfo.API\\Migrations\\20251029101418_Test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\migrations\\20251029094747_cityinfodbaddpoidescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\migrations\\20251029094747_cityinfodbaddpoidescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\services\\localmailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\services\\localmailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|c:\\download\\asp.net\\cityinfo.api\\cityinfo\\cityinfo.api\\migrations\\20251029100733_initialdataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC55867-3441-4F72-9928-85435938B5C8}|CityInfo.API\\CityInfo.API.csproj|solutionrelative:cityinfo.api\\migrations\\20251029100733_initialdataseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1620274243:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:880211745:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1801095151:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CityWithoutPointOfInterestDto.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\CityWithoutPointOfInterestDto.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Models\\CityWithoutPointOfInterestDto.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\CityWithoutPointOfInterestDto.cs",
+              "RelativeToolTip": "CityInfo.API\\Models\\CityWithoutPointOfInterestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T08:48:16.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CitiesDataStore.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\CitiesDataStore.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\CitiesDataStore.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\CitiesDataStore.cs",
+              "RelativeToolTip": "CityInfo.API\\CitiesDataStore.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:12:51.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CitiesController.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Controllers\\CitiesController.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Controllers\\CitiesController.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Controllers\\CitiesController.cs*",
+              "RelativeToolTip": "CityInfo.API\\Controllers\\CitiesController.cs*",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T13:14:25.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PointsOfInterestController.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Controllers\\PointsOfInterestController.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Controllers\\PointsOfInterestController.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Controllers\\PointsOfInterestController.cs",
+              "RelativeToolTip": "CityInfo.API\\Controllers\\PointsOfInterestController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwIoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T09:40:53.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251107094230_MiniPOSMigration.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251107094230_MiniPOSMigration.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Migrations\\20251107094230_MiniPOSMigration.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251107094230_MiniPOSMigration.cs",
+              "RelativeToolTip": "CityInfo.API\\Migrations\\20251107094230_MiniPOSMigration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:42:30.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Pro.json",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\appsettings.Pro.json",
+              "RelativeDocumentMoniker": "CityInfo.API\\appsettings.Pro.json",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\appsettings.Pro.json",
+              "RelativeToolTip": "CityInfo.API\\appsettings.Pro.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-08T06:52:21.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CityDto.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\CityDto.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Models\\CityDto.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\CityDto.cs",
+              "RelativeToolTip": "CityInfo.API\\Models\\CityDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T03:26:10.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CityInfoContext.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\DbContexts\\CityInfoContext.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\DbContexts\\CityInfoContext.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\DbContexts\\CityInfoContext.cs",
+              "RelativeToolTip": "CityInfo.API\\DbContexts\\CityInfoContext.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwD8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:19:42.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PointOfInterestForUpdateDto.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\PointOfInterestForUpdateDto.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Models\\PointOfInterestForUpdateDto.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\PointOfInterestForUpdateDto.cs",
+              "RelativeToolTip": "CityInfo.API\\Models\\PointOfInterestForUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T07:32:29.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PointOfInterestForCreationDto.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\PointOfInterestForCreationDto.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Models\\PointOfInterestForCreationDto.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\PointOfInterestForCreationDto.cs",
+              "RelativeToolTip": "CityInfo.API\\Models\\PointOfInterestForCreationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T00:14:44.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PointOfInterestDto.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\PointOfInterestDto.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Models\\PointOfInterestDto.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Models\\PointOfInterestDto.cs",
+              "RelativeToolTip": "CityInfo.API\\Models\\PointOfInterestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:04:11.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Program.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Program.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Program.cs",
+              "RelativeToolTip": "CityInfo.API\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:55:30.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CityInfo.API.csproj",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\CityInfo.API.csproj",
+              "RelativeDocumentMoniker": "CityInfo.API\\CityInfo.API.csproj",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\CityInfo.API.csproj",
+              "RelativeToolTip": "CityInfo.API\\CityInfo.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-30T09:16:00.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CityProfile.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Profiles\\CityProfile.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Profiles\\CityProfile.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Profiles\\CityProfile.cs",
+              "RelativeToolTip": "CityInfo.API\\Profiles\\CityProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:27:05.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PointOfInterest.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Entities\\PointOfInterest.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Entities\\PointOfInterest.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Entities\\PointOfInterest.cs",
+              "RelativeToolTip": "CityInfo.API\\Entities\\PointOfInterest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:10:26.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Entities\\City.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Entities\\City.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Entities\\City.cs",
+              "RelativeToolTip": "CityInfo.API\\Entities\\City.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:37:04.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CityInfoRepository.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\CityInfoRepository.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Services\\CityInfoRepository.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\CityInfoRepository.cs",
+              "RelativeToolTip": "CityInfo.API\\Services\\CityInfoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:35:33.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ICityInfoRepository.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\ICityInfoRepository.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Services\\ICityInfoRepository.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\ICityInfoRepository.cs",
+              "RelativeToolTip": "CityInfo.API\\Services\\ICityInfoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:06:33.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CloudMailService.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\CloudMailService.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Services\\CloudMailService.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\CloudMailService.cs",
+              "RelativeToolTip": "CityInfo.API\\Services\\CloudMailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:05:37.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251029093032_CityInfoDBInitialMigration.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251029093032_CityInfoDBInitialMigration.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Migrations\\20251029093032_CityInfoDBInitialMigration.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251029093032_CityInfoDBInitialMigration.cs",
+              "RelativeToolTip": "CityInfo.API\\Migrations\\20251029093032_CityInfoDBInitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:30:32.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CityInfoContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\CityInfoContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Migrations\\CityInfoContextModelSnapshot.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\CityInfoContextModelSnapshot.cs",
+              "RelativeToolTip": "CityInfo.API\\Migrations\\CityInfoContextModelSnapshot.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:48:20.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IMailService.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\IMailService.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Services\\IMailService.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\IMailService.cs",
+              "RelativeToolTip": "CityInfo.API\\Services\\IMailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T09:04:00.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CityInfo.API\\appsettings.json",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\appsettings.json",
+              "RelativeToolTip": "CityInfo.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T06:54:16.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CityInfo.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\appsettings.Development.json",
+              "RelativeToolTip": "CityInfo.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T09:23:42.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20251029101418_Test.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251029101418_Test.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Migrations\\20251029101418_Test.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251029101418_Test.cs",
+              "RelativeToolTip": "CityInfo.API\\Migrations\\20251029101418_Test.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:14:18.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251029100733_InitialDataSeed.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251029100733_InitialDataSeed.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Migrations\\20251029100733_InitialDataSeed.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251029100733_InitialDataSeed.cs",
+              "RelativeToolTip": "CityInfo.API\\Migrations\\20251029100733_InitialDataSeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:07:33.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251029094747_CityInfoDBAddPOIDescription.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251029094747_CityInfoDBAddPOIDescription.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Migrations\\20251029094747_CityInfoDBAddPOIDescription.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Migrations\\20251029094747_CityInfoDBAddPOIDescription.cs",
+              "RelativeToolTip": "CityInfo.API\\Migrations\\20251029094747_CityInfoDBAddPOIDescription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:47:48.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LocalMailService.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\LocalMailService.cs",
+              "RelativeDocumentMoniker": "CityInfo.API\\Services\\LocalMailService.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\CityInfo\\CityInfo.API\\Services\\LocalMailService.cs",
+              "RelativeToolTip": "CityInfo.API\\Services\\LocalMailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T08:34:00.207Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

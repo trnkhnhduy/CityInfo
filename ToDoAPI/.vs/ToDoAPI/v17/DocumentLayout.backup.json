@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Download\\ASP.NET\\CityInfo.API\\ToDoAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|c:\\download\\asp.net\\cityinfo.api\\todoapi\\todoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|solutionrelative:todoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|c:\\download\\asp.net\\cityinfo.api\\todoapi\\todoapi\\todoapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|solutionrelative:todoapi\\todoapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|c:\\download\\asp.net\\cityinfo.api\\todoapi\\todoapi\\tododb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|solutionrelative:todoapi\\tododb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|c:\\download\\asp.net\\cityinfo.api\\todoapi\\todoapi\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|solutionrelative:todoapi\\todo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|c:\\download\\asp.net\\cityinfo.api\\todoapi\\todoapi\\todoapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{165D1194-83AE-4146-9E4D-A873D5994C71}|ToDoAPI\\ToDoAPI.csproj|solutionrelative:todoapi\\todoapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ToDoAPI.http",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\ToDoAPI\\ToDoAPI\\ToDoAPI.http",
+              "RelativeDocumentMoniker": "ToDoAPI\\ToDoAPI.http",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\ToDoAPI\\ToDoAPI\\ToDoAPI.http*",
+              "RelativeToolTip": "ToDoAPI\\ToDoAPI.http*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-15T05:11:00.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ToDoDB.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\ToDoAPI\\ToDoAPI\\ToDoDB.cs",
+              "RelativeDocumentMoniker": "ToDoAPI\\ToDoDB.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\ToDoAPI\\ToDoAPI\\ToDoDB.cs",
+              "RelativeToolTip": "ToDoAPI\\ToDoDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:59:30.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ToDo.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\ToDoAPI\\ToDoAPI\\ToDo.cs",
+              "RelativeDocumentMoniker": "ToDoAPI\\ToDo.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\ToDoAPI\\ToDoAPI\\ToDo.cs",
+              "RelativeToolTip": "ToDoAPI\\ToDo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:57:37.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ToDoAPI.csproj",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\TodoAPI\\ToDoAPI\\ToDoAPI.csproj",
+              "RelativeDocumentMoniker": "ToDoAPI\\ToDoAPI.csproj",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\TodoAPI\\ToDoAPI\\ToDoAPI.csproj",
+              "RelativeToolTip": "ToDoAPI\\ToDoAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-15T03:49:02.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Download\\ASP.NET\\CityInfo.API\\ToDoAPI\\ToDoAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ToDoAPI\\Program.cs",
+              "ToolTip": "C:\\Download\\ASP.NET\\CityInfo.API\\ToDoAPI\\ToDoAPI\\Program.cs",
+              "RelativeToolTip": "ToDoAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T03:47:05.578Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

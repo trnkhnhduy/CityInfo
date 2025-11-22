@@ -1,0 +1,586 @@
+2025-10-29 16:15:53.786 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:15:54.472 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:15:55.046 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:17:59.664 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:17:59.985 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:18:00.073 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:18:00.081 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:19:38.161 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:19:38.482 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:19:38.552 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:19:38.556 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:27:42.971 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:27:43.361 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:27:43.442 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:27:43.450 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:28:58.496 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:28:58.810 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:28:58.878 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:28:58.881 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:30:31.297 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:30:31.612 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:30:32.087 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:30:47.077 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:30:47.391 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:30:47.460 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:30:47.464 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:36:47.225 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:36:47.542 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:36:47.611 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:36:47.627 +07:00 [DBG] Created DbConnection. (14ms).
+2025-10-29 16:36:47.630 +07:00 [DBG] Migrating using database 'main' on server 'CityInfo.db'.
+2025-10-29 16:36:47.640 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:36:47.642 +07:00 [DBG] Created DbConnection. (2ms).
+2025-10-29 16:36:47.643 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:36:47.656 +07:00 [DBG] An error occurred using the connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:36:47.657 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:36:47.660 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 16:36:47.660 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:36:47.667 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:36:47.671 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:36:47.674 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2025-10-29 16:36:47.675 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2025-10-29 16:36:47.678 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2025-10-29 16:36:47.696 +07:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2025-10-29 16:36:47.697 +07:00 [DBG] Closing connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:36:47.699 +07:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (2ms).
+2025-10-29 16:36:47.699 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:36:47.699 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:36:47.700 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-29 16:36:47.701 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 16:36:47.701 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:36:47.701 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:36:47.701 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsLock' AND "type" = 'table';
+2025-10-29 16:36:47.705 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsLock' AND "type" = 'table';
+2025-10-29 16:36:47.705 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:36:47.705 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:47.705 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:47.705 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsLock" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK___EFMigrationsLock" PRIMARY KEY,
+    "Timestamp" TEXT NOT NULL
+);
+2025-10-29 16:36:47.720 +07:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsLock" (
+    "Id" INTEGER NOT NULL CONSTRAINT "PK___EFMigrationsLock" PRIMARY KEY,
+    "Timestamp" TEXT NOT NULL
+);
+2025-10-29 16:36:47.721 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 16:36:47.721 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:36:47.721 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:36:47.721 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT OR IGNORE INTO "__EFMigrationsLock"("Id", "Timestamp") VALUES(1, '2025-10-29 09:36:47.7214329+00:00');
+SELECT changes();
+2025-10-29 16:36:47.752 +07:00 [INF] Executed DbCommand (30ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT OR IGNORE INTO "__EFMigrationsLock"("Id", "Timestamp") VALUES(1, '2025-10-29 09:36:47.7214329+00:00');
+SELECT changes();
+2025-10-29 16:36:47.792 +07:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2025-10-29 16:36:47.794 +07:00 [DBG] Began transaction with isolation level 'Serializable'.
+2025-10-29 16:36:47.795 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:36:47.795 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:47.795 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:47.795 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-10-29 16:36:47.795 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-10-29 16:36:47.796 +07:00 [DBG] Committing transaction.
+2025-10-29 16:36:47.797 +07:00 [DBG] Committed transaction.
+2025-10-29 16:36:47.798 +07:00 [DBG] Disposing transaction.
+2025-10-29 16:36:47.800 +07:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2025-10-29 16:36:47.800 +07:00 [DBG] Began transaction with isolation level 'Serializable'.
+2025-10-29 16:36:47.801 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:36:47.801 +07:00 [DBG] Created DbConnection. (0ms).
+2025-10-29 16:36:47.801 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:36:47.802 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:36:47.802 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:36:47.802 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 16:36:47.803 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 16:36:47.803 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:36:47.803 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:36:47.803 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-29 16:36:47.803 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-29 16:36:47.804 +07:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-29 16:36:47.804 +07:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-29 16:36:47.804 +07:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-29 16:36:47.804 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-29 16:36:47.804 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-29 16:36:47.805 +07:00 [DBG] Closing data reader to 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:36:47.806 +07:00 [DBG] A data reader for 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 1ms reading results.
+2025-10-29 16:36:47.810 +07:00 [INF] Applying migration '20251029093032_CityInfoDBInitialMigration'.
+2025-10-29 16:36:47.818 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:36:47.818 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:47.818 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:47.818 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Cities" (
+    "ID" INTEGER NOT NULL CONSTRAINT "PK_Cities" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "Description" TEXT NULL
+);
+2025-10-29 16:36:47.818 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "Cities" (
+    "ID" INTEGER NOT NULL CONSTRAINT "PK_Cities" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "Description" TEXT NULL
+);
+2025-10-29 16:36:48.860 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:36:48.860 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:48.860 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:48.860 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "PointOfInterests" (
+    "ID" INTEGER NOT NULL CONSTRAINT "PK_PointOfInterests" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "CityId" INTEGER NOT NULL,
+    CONSTRAINT "FK_PointOfInterests_Cities_CityId" FOREIGN KEY ("CityId") REFERENCES "Cities" ("ID") ON DELETE CASCADE
+);
+2025-10-29 16:36:48.860 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE "PointOfInterests" (
+    "ID" INTEGER NOT NULL CONSTRAINT "PK_PointOfInterests" PRIMARY KEY AUTOINCREMENT,
+    "Name" TEXT NOT NULL,
+    "CityId" INTEGER NOT NULL,
+    CONSTRAINT "FK_PointOfInterests_Cities_CityId" FOREIGN KEY ("CityId") REFERENCES "Cities" ("ID") ON DELETE CASCADE
+);
+2025-10-29 16:36:48.860 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:36:48.860 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:48.861 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:48.861 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_PointOfInterests_CityId" ON "PointOfInterests" ("CityId");
+2025-10-29 16:36:48.861 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX "IX_PointOfInterests_CityId" ON "PointOfInterests" ("CityId");
+2025-10-29 16:36:48.861 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:36:48.861 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:48.861 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:36:48.861 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251029093032_CityInfoDBInitialMigration', '9.0.9');
+2025-10-29 16:36:48.861 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251029093032_CityInfoDBInitialMigration', '9.0.9');
+2025-10-29 16:36:48.861 +07:00 [DBG] Committing transaction.
+2025-10-29 16:36:48.865 +07:00 [DBG] Committed transaction.
+2025-10-29 16:36:48.866 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 16:36:48.866 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:36:48.866 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:36:48.866 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "__EFMigrationsLock";
+2025-10-29 16:36:48.867 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "__EFMigrationsLock";
+2025-10-29 16:36:48.867 +07:00 [DBG] Disposing transaction.
+2025-10-29 16:36:48.867 +07:00 [DBG] Closing connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:36:48.867 +07:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 16:36:48.868 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:36:48.869 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:36:48.869 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 16:47:46.835 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:47:47.246 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:47:47.785 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:48:56.881 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 16:48:57.198 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 16:48:57.275 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:48:57.287 +07:00 [DBG] Created DbConnection. (10ms).
+2025-10-29 16:48:57.290 +07:00 [DBG] Migrating using database 'main' on server 'CityInfo.db'.
+2025-10-29 16:48:57.300 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:48:57.302 +07:00 [DBG] Created DbConnection. (1ms).
+2025-10-29 16:48:57.303 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:48:57.318 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:48:57.320 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:48:57.323 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 16:48:57.323 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:48:57.324 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:48:57.325 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-29 16:48:57.330 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 16:48:57.333 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (3ms).
+2025-10-29 16:48:57.334 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (5ms).
+2025-10-29 16:48:57.338 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsLock' AND "type" = 'table';
+2025-10-29 16:48:57.353 +07:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsLock' AND "type" = 'table';
+2025-10-29 16:48:57.354 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 16:48:57.354 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:48:57.354 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:48:57.354 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT OR IGNORE INTO "__EFMigrationsLock"("Id", "Timestamp") VALUES(1, '2025-10-29 09:48:57.3545291+00:00');
+SELECT changes();
+2025-10-29 16:48:57.359 +07:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT OR IGNORE INTO "__EFMigrationsLock"("Id", "Timestamp") VALUES(1, '2025-10-29 09:48:57.3545291+00:00');
+SELECT changes();
+2025-10-29 16:48:57.398 +07:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2025-10-29 16:48:57.399 +07:00 [DBG] Began transaction with isolation level 'Serializable'.
+2025-10-29 16:48:57.400 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:48:57.400 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:48:57.400 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:48:57.400 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-10-29 16:48:57.400 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-10-29 16:48:57.401 +07:00 [DBG] Committing transaction.
+2025-10-29 16:48:57.401 +07:00 [DBG] Committed transaction.
+2025-10-29 16:48:57.402 +07:00 [DBG] Disposing transaction.
+2025-10-29 16:48:57.403 +07:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2025-10-29 16:48:57.403 +07:00 [DBG] Began transaction with isolation level 'Serializable'.
+2025-10-29 16:48:57.404 +07:00 [DBG] Creating DbConnection.
+2025-10-29 16:48:57.404 +07:00 [DBG] Created DbConnection. (0ms).
+2025-10-29 16:48:57.404 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:48:57.404 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:48:57.404 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:48:57.404 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 16:48:57.404 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 16:48:57.404 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:48:57.404 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:48:57.404 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-29 16:48:57.405 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-29 16:48:57.406 +07:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-29 16:48:57.440 +07:00 [DBG] Created DbCommand for 'ExecuteReader' (34ms).
+2025-10-29 16:48:57.441 +07:00 [DBG] Initialized DbCommand for 'ExecuteReader' (34ms).
+2025-10-29 16:48:57.442 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-29 16:48:57.443 +07:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-29 16:48:57.452 +07:00 [DBG] Closing data reader to 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:48:57.455 +07:00 [DBG] A data reader for 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 8ms reading results.
+2025-10-29 16:48:57.466 +07:00 [INF] Applying migration '20251029094747_CityInfoDBAddPOIDescription'.
+2025-10-29 16:48:57.473 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:48:57.473 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:48:57.473 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:48:57.473 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "PointOfInterests" ADD "Description" TEXT NOT NULL DEFAULT '';
+2025-10-29 16:48:57.473 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE "PointOfInterests" ADD "Description" TEXT NOT NULL DEFAULT '';
+2025-10-29 16:48:57.473 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 16:48:57.473 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:48:57.473 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 16:48:57.473 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251029094747_CityInfoDBAddPOIDescription', '9.0.9');
+2025-10-29 16:48:57.473 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251029094747_CityInfoDBAddPOIDescription', '9.0.9');
+2025-10-29 16:48:57.474 +07:00 [DBG] Committing transaction.
+2025-10-29 16:48:57.475 +07:00 [DBG] Committed transaction.
+2025-10-29 16:48:57.475 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 16:48:57.475 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:48:57.475 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 16:48:57.475 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "__EFMigrationsLock";
+2025-10-29 16:48:57.476 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "__EFMigrationsLock";
+2025-10-29 16:48:57.476 +07:00 [DBG] Disposing transaction.
+2025-10-29 16:48:57.478 +07:00 [DBG] Closing connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 16:48:57.482 +07:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (5ms).
+2025-10-29 16:48:57.482 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 16:48:57.483 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 16:48:57.483 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 17:07:32.717 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 17:07:33.113 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 17:07:33.622 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 17:07:41.028 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 17:07:41.358 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 17:07:41.455 +07:00 [DBG] Creating DbConnection.
+2025-10-29 17:07:41.469 +07:00 [DBG] Created DbConnection. (12ms).
+2025-10-29 17:07:41.474 +07:00 [DBG] Migrating using database 'main' on server 'CityInfo.db'.
+2025-10-29 17:07:41.481 +07:00 [DBG] Creating DbConnection.
+2025-10-29 17:07:41.483 +07:00 [DBG] Created DbConnection. (1ms).
+2025-10-29 17:07:41.484 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:07:41.496 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:07:41.498 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:07:41.502 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 17:07:41.502 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:07:41.503 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:07:41.504 +07:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-29 17:07:41.509 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 17:07:41.513 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (3ms).
+2025-10-29 17:07:41.514 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (6ms).
+2025-10-29 17:07:41.519 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsLock' AND "type" = 'table';
+2025-10-29 17:07:41.534 +07:00 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsLock' AND "type" = 'table';
+2025-10-29 17:07:41.535 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 17:07:41.535 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 17:07:41.535 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 17:07:41.535 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT OR IGNORE INTO "__EFMigrationsLock"("Id", "Timestamp") VALUES(1, '2025-10-29 10:07:41.5350791+00:00');
+SELECT changes();
+2025-10-29 17:07:41.538 +07:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT OR IGNORE INTO "__EFMigrationsLock"("Id", "Timestamp") VALUES(1, '2025-10-29 10:07:41.5350791+00:00');
+SELECT changes();
+2025-10-29 17:07:41.588 +07:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2025-10-29 17:07:41.590 +07:00 [DBG] Began transaction with isolation level 'Serializable'.
+2025-10-29 17:07:41.591 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 17:07:41.591 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 17:07:41.591 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 17:07:41.591 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-10-29 17:07:41.592 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+    "MigrationId" TEXT NOT NULL CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY,
+    "ProductVersion" TEXT NOT NULL
+);
+2025-10-29 17:07:41.592 +07:00 [DBG] Committing transaction.
+2025-10-29 17:07:41.593 +07:00 [DBG] Committed transaction.
+2025-10-29 17:07:41.594 +07:00 [DBG] Disposing transaction.
+2025-10-29 17:07:41.595 +07:00 [DBG] Beginning transaction with isolation level 'Unspecified'.
+2025-10-29 17:07:41.595 +07:00 [DBG] Began transaction with isolation level 'Serializable'.
+2025-10-29 17:07:41.596 +07:00 [DBG] Creating DbConnection.
+2025-10-29 17:07:41.596 +07:00 [DBG] Created DbConnection. (0ms).
+2025-10-29 17:07:41.596 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:07:41.596 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:07:41.596 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:07:41.596 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 17:07:41.596 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 17:07:41.596 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 17:07:41.596 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 17:07:41.596 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-29 17:07:41.596 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-29 17:07:41.598 +07:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-29 17:07:41.598 +07:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-29 17:07:41.598 +07:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-29 17:07:41.598 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-29 17:07:41.746 +07:00 [INF] Executed DbCommand (148ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-29 17:07:41.749 +07:00 [DBG] Closing data reader to 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:07:41.750 +07:00 [DBG] A data reader for 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 3ms reading results.
+2025-10-29 17:07:41.756 +07:00 [INF] Applying migration '20251029100733_InitialDataSeed'.
+2025-10-29 17:07:41.774 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 17:07:41.774 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 17:07:41.774 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 17:07:41.774 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Cities" ("ID", "Description", "Name")
+VALUES (1, 'The one with the big park.', 'New York City');
+SELECT changes();
+
+INSERT INTO "Cities" ("ID", "Description", "Name")
+VALUES (2, 'The one with the cathedral.', 'Antwerp');
+SELECT changes();
+
+INSERT INTO "Cities" ("ID", "Description", "Name")
+VALUES (3, 'The one with the Eiffel Tower.', 'Paris');
+SELECT changes();
+2025-10-29 17:07:41.774 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Cities" ("ID", "Description", "Name")
+VALUES (1, 'The one with the big park.', 'New York City');
+SELECT changes();
+
+INSERT INTO "Cities" ("ID", "Description", "Name")
+VALUES (2, 'The one with the cathedral.', 'Antwerp');
+SELECT changes();
+
+INSERT INTO "Cities" ("ID", "Description", "Name")
+VALUES (3, 'The one with the Eiffel Tower.', 'Paris');
+SELECT changes();
+2025-10-29 17:07:41.774 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 17:07:41.774 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 17:07:41.774 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 17:07:41.774 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (101, 1, 'The largest park in Manhattan.', 'Central Park');
+SELECT changes();
+
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (102, 1, 'A famous 102-story skyscraper.', 'Empire State Building');
+SELECT changes();
+
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (201, 2, 'A beautiful Gothic cathedral.', 'Cathedral of Our Lady');
+SELECT changes();
+
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (301, 3, 'A wrought-iron lattice tower.', 'Eiffel Tower');
+SELECT changes();
+
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (302, 3, 'Home to the Mona Lisa.', 'Louvre Museum');
+SELECT changes();
+2025-10-29 17:07:41.774 +07:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (101, 1, 'The largest park in Manhattan.', 'Central Park');
+SELECT changes();
+
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (102, 1, 'A famous 102-story skyscraper.', 'Empire State Building');
+SELECT changes();
+
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (201, 2, 'A beautiful Gothic cathedral.', 'Cathedral of Our Lady');
+SELECT changes();
+
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (301, 3, 'A wrought-iron lattice tower.', 'Eiffel Tower');
+SELECT changes();
+
+INSERT INTO "PointOfInterests" ("ID", "CityId", "Description", "Name")
+VALUES (302, 3, 'Home to the Mona Lisa.', 'Louvre Museum');
+SELECT changes();
+2025-10-29 17:07:41.775 +07:00 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2025-10-29 17:07:41.775 +07:00 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 17:07:41.775 +07:00 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (0ms).
+2025-10-29 17:07:41.775 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251029100733_InitialDataSeed', '9.0.9');
+2025-10-29 17:07:43.648 +07:00 [INF] Executed DbCommand (1,873ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")
+VALUES ('20251029100733_InitialDataSeed', '9.0.9');
+2025-10-29 17:07:43.648 +07:00 [DBG] Committing transaction.
+2025-10-29 17:07:43.654 +07:00 [DBG] Committed transaction.
+2025-10-29 17:07:43.654 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 17:07:43.654 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 17:07:43.654 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (0ms).
+2025-10-29 17:07:43.654 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "__EFMigrationsLock";
+2025-10-29 17:07:43.655 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "__EFMigrationsLock";
+2025-10-29 17:07:43.655 +07:00 [DBG] Disposing transaction.
+2025-10-29 17:07:43.656 +07:00 [DBG] Closing connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:07:43.657 +07:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (1ms).
+2025-10-29 17:07:43.658 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 17:07:43.658 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:07:43.658 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 17:11:44.103 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 17:11:44.437 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 17:11:44.971 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 17:14:17.771 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 17:14:18.113 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 17:14:18.491 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 17:14:35.939 +07:00 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-29 17:14:36.274 +07:00 [DBG] Entity Framework Core 9.0.9 initialized 'CityInfoContext' using provider 'Microsoft.EntityFrameworkCore.Sqlite:9.0.9' with options: None
+2025-10-29 17:14:36.597 +07:00 [DBG] Creating DbConnection.
+2025-10-29 17:14:36.607 +07:00 [DBG] Created DbConnection. (10ms).
+2025-10-29 17:14:36.611 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:14:36.617 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:14:36.619 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:14:36.622 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 17:14:36.626 +07:00 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2025-10-29 17:14:36.626 +07:00 [DBG] Creating DbConnection.
+2025-10-29 17:14:36.626 +07:00 [DBG] Created DbConnection. (0ms).
+2025-10-29 17:14:36.630 +07:00 [DBG] Created DbCommand for 'ExecuteScalar' (3ms).
+2025-10-29 17:14:36.630 +07:00 [DBG] Initialized DbCommand for 'ExecuteScalar' (6ms).
+2025-10-29 17:14:36.630 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:14:36.631 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:14:36.635 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-29 17:14:36.658 +07:00 [INF] Executed DbCommand (23ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "name" = '__EFMigrationsHistory' AND "type" = 'table';
+2025-10-29 17:14:36.660 +07:00 [DBG] Closing connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:14:36.661 +07:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (2ms).
+2025-10-29 17:14:36.669 +07:00 [DBG] Opening connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:14:36.669 +07:00 [DBG] Opened connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:14:36.669 +07:00 [DBG] Creating DbCommand for 'ExecuteReader'.
+2025-10-29 17:14:36.669 +07:00 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2025-10-29 17:14:36.669 +07:00 [DBG] Initialized DbCommand for 'ExecuteReader' (0ms).
+2025-10-29 17:14:36.670 +07:00 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-29 17:14:36.670 +07:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "MigrationId", "ProductVersion"
+FROM "__EFMigrationsHistory"
+ORDER BY "MigrationId";
+2025-10-29 17:14:36.672 +07:00 [DBG] Closing data reader to 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:14:36.672 +07:00 [DBG] A data reader for 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db' is being disposed after spending 1ms reading results.
+2025-10-29 17:14:36.672 +07:00 [DBG] Closing connection to database 'main' on server 'C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API\CityInfo.db'.
+2025-10-29 17:14:36.672 +07:00 [DBG] Closed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 17:14:36.704 +07:00 [DBG] 'CityInfoContext' disposed.
+2025-10-29 17:14:36.704 +07:00 [DBG] Disposing connection to database 'main' on server 'CityInfo.db'.
+2025-10-29 17:14:36.704 +07:00 [DBG] Disposed connection to database 'main' on server 'CityInfo.db' (0ms).
+2025-10-29 17:26:44.491 +07:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-29 17:26:44.661 +07:00 [DBG] Hosting starting
+2025-10-29 17:26:44.681 +07:00 [DBG] Middleware loaded
+2025-10-29 17:26:44.683 +07:00 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16509 B).
+2025-10-29 17:26:44.686 +07:00 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2025-10-29 17:26:44.852 +07:00 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2025-10-29 17:26:45.032 +07:00 [INF] Now listening on: https://localhost:7276
+2025-10-29 17:26:45.033 +07:00 [INF] Now listening on: http://localhost:5140
+2025-10-29 17:26:45.034 +07:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2025-10-29 17:26:45.034 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2025-10-29 17:26:45.035 +07:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-10-29 17:26:45.035 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-10-29 17:26:45.267 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 17:26:45.270 +07:00 [INF] Hosting environment: Development
+2025-10-29 17:26:45.270 +07:00 [INF] Content root path: C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API
+2025-10-29 17:26:45.271 +07:00 [DBG] Hosting started
+2025-10-29 17:27:30.481 +07:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-29 17:27:30.560 +07:00 [DBG] Hosting starting
+2025-10-29 17:27:30.569 +07:00 [DBG] Middleware loaded
+2025-10-29 17:27:30.571 +07:00 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16509 B).
+2025-10-29 17:27:30.572 +07:00 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2025-10-29 17:27:30.598 +07:00 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2025-10-29 17:27:30.630 +07:00 [INF] Now listening on: https://localhost:7276
+2025-10-29 17:27:30.632 +07:00 [INF] Now listening on: http://localhost:5140
+2025-10-29 17:27:30.632 +07:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2025-10-29 17:27:30.632 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2025-10-29 17:27:30.633 +07:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-10-29 17:27:30.633 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-10-29 17:27:30.703 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 17:27:30.705 +07:00 [INF] Hosting environment: Development
+2025-10-29 17:27:30.705 +07:00 [INF] Content root path: C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API
+2025-10-29 17:27:30.706 +07:00 [DBG] Hosting started
+2025-10-29 17:27:40.308 +07:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-29 17:27:40.366 +07:00 [DBG] Hosting starting
+2025-10-29 17:27:40.374 +07:00 [DBG] Middleware loaded
+2025-10-29 17:27:40.377 +07:00 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16509 B).
+2025-10-29 17:27:40.377 +07:00 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2025-10-29 17:27:40.403 +07:00 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2025-10-29 17:27:40.434 +07:00 [INF] Now listening on: https://localhost:7276
+2025-10-29 17:27:40.436 +07:00 [INF] Now listening on: http://localhost:5140
+2025-10-29 17:27:40.437 +07:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2025-10-29 17:27:40.437 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2025-10-29 17:27:40.437 +07:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-10-29 17:27:40.438 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-10-29 17:27:40.591 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 17:27:40.592 +07:00 [INF] Hosting environment: Development
+2025-10-29 17:27:40.593 +07:00 [INF] Content root path: C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API
+2025-10-29 17:27:40.593 +07:00 [DBG] Hosting started
+2025-10-29 17:37:28.939 +07:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-29 17:37:28.996 +07:00 [DBG] Hosting starting
+2025-10-29 17:37:29.005 +07:00 [DBG] Middleware loaded
+2025-10-29 17:37:29.007 +07:00 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16509 B).
+2025-10-29 17:37:29.008 +07:00 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2025-10-29 17:37:29.034 +07:00 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2025-10-29 17:37:29.065 +07:00 [INF] Now listening on: https://localhost:7276
+2025-10-29 17:37:29.067 +07:00 [INF] Now listening on: http://localhost:5140
+2025-10-29 17:37:29.068 +07:00 [DBG] Loaded hosting startup assembly CityInfo.API
+2025-10-29 17:37:29.068 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2025-10-29 17:37:29.068 +07:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2025-10-29 17:37:29.068 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2025-10-29 17:37:29.135 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-29 17:37:29.137 +07:00 [INF] Hosting environment: Development
+2025-10-29 17:37:29.138 +07:00 [INF] Content root path: C:\Download\ASP.NET\CityInfo.API\CityInfo\CityInfo.API
+2025-10-29 17:37:29.138 +07:00 [DBG] Hosting started
